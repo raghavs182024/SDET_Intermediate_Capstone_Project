@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParallelBrowserTesting" parallel="tests" thread-count="3">
+    <test name="ChromeTest">
+        <parameter name="browser" value="firefox" />
+        <classes>
+            <class name="functions.stockValidation" />
+        </classes>
+    </test>
+    <!--<test name="FirefoxTest">
+        <parameter name="browser" value="firefox" />
+        <classes>
+            <class name="functions.stockValidation" />
+        </classes>
+    </test>
+    <test name="EdgeTest">
+        <parameter name="browser" value="firefox" />
+        <classes>
+            <class name="functions.stockValidation" />
+        </classes>
+    </test>-->
+</suite>
